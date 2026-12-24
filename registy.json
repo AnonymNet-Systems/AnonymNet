@@ -1,0 +1,12 @@
+{
+  "a1b2c3d4e5f60001": {
+    "target": "https://githubusercontent.com/AnonymNet-Systems/AnonymNet/main/sites/wiki/index.html",
+    "title": "Центральная Вики Анонимнета",
+    "category": "wiki"
+  },
+  "a1b2c3d4e5f60002": {
+    "target": "https://githubusercontent.com/AnonymNet-Systems/AnonymNet/main/sites/gov/index.html"
+    "title": "Портал АИА",
+    "category": "gov"
+  }
+}
